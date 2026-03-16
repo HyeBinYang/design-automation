@@ -1,0 +1,7 @@
+{
+  "pageType": "dashboard",
+  "description": "매출 현황을 한눈에 볼 수 있는 대시보드. KPI 카드 3개(총매출, 지출, 순이익), 월별 매출 추이 라인 차트, 최근 거래 내역 테이블 필요.",
+  "responsive": {
+    "breakpoints": ["desktop", "tablet", "mobile"]
+  }
+}

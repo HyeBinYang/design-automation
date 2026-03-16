@@ -1,0 +1,7 @@
+{
+  "pageType": "detail",
+  "description": "거래 상세 정보 페이지. 거래 정보 카드(좌측 넓게), 금액 요약 카드(우측), 하단에 관련 거래 테이블과 활동 로그 테이블 나란히.",
+  "responsive": {
+    "breakpoints": ["desktop", "tablet", "mobile"]
+  }
+}

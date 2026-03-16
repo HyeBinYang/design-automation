@@ -1,0 +1,17 @@
+# 환경변수
+.env
+.env.local
+
+# 의존성
+node_modules/
+
+# 생성된 output (프로젝트별로 다르므로 제외)
+output/
+
+# macOS
+.DS_Store
+
+# 에디터
+.vscode/
+.idea/
+*.swp

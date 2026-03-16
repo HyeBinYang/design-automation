@@ -1,0 +1,7 @@
+{
+  "pageType": "list",
+  "description": "거래 내역을 검색하고 필터링할 수 있는 목록 페이지. 날짜/상태/금액 필터바, 거래 목록 테이블, 하단 페이지네이션 필요.",
+  "responsive": {
+    "breakpoints": ["desktop", "tablet", "mobile"]
+  }
+}

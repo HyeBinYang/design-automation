@@ -1,0 +1,92 @@
+# Finance Design System Tokens
+# 디자인 시스템은 고정 — AI가 변경하지 않음
+
+colors:
+  brand:
+    primary: "#2563EB"
+    secondary: "#7C3AED"
+  bg:
+    surface: "#FFFFFF"
+    muted: "#F9FAFB"
+    accent: "#EFF6FF"
+  text:
+    primary: "#111827"
+    secondary: "#6B7280"
+    inverse: "#FFFFFF"
+  border:
+    default: "#E5E7EB"
+    focus: "#2563EB"
+  status:
+    positive: "#10B981"
+    negative: "#EF4444"
+    warning: "#F59E0B"
+
+spacing:
+  1: 4
+  2: 8
+  3: 12
+  4: 16
+  5: 20
+  6: 24
+  8: 32
+  10: 40
+  12: 48
+  16: 64
+
+typography:
+  heading:
+    xl:
+      fontSize: 30
+      fontWeight: 700
+      lineHeight: 36
+    lg:
+      fontSize: 24
+      fontWeight: 700
+      lineHeight: 32
+    md:
+      fontSize: 20
+      fontWeight: 600
+      lineHeight: 28
+    sm:
+      fontSize: 16
+      fontWeight: 600
+      lineHeight: 24
+  body:
+    md:
+      fontSize: 14
+      fontWeight: 400
+      lineHeight: 20
+    sm:
+      fontSize: 12
+      fontWeight: 400
+      lineHeight: 16
+
+grid:
+  columns: 12
+  gutter: 16
+  margin: 24
+
+breakpoints:
+  desktop:
+    minWidth: 1280
+    columns: 12
+    frameWidth: 1440
+  tablet:
+    minWidth: 768
+    columns: 8
+    frameWidth: 768
+  mobile:
+    minWidth: 0
+    columns: 4
+    frameWidth: 375
+
+radius:
+  sm: 4
+  md: 8
+  lg: 12
+  xl: 16
+
+shadow:
+  sm: "0 1px 2px rgba(0,0,0,0.05)"
+  md: "0 4px 6px rgba(0,0,0,0.07)"
+  lg: "0 10px 15px rgba(0,0,0,0.1)"

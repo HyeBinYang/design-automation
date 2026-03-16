@@ -1,0 +1,120 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: Inter, sans-serif;
+        padding: 16px;
+        background: #fff;
+      }
+      h3 {
+        font-size: 14px;
+        font-weight: 600;
+        margin-bottom: 4px;
+      }
+      .subtitle {
+        font-size: 11px;
+        color: #888;
+        margin-bottom: 12px;
+      }
+      textarea {
+        width: 100%;
+        height: 160px;
+        font-size: 11px;
+        font-family: monospace;
+        border: 1px solid #e0e0e0;
+        border-radius: 6px;
+        padding: 8px;
+        resize: none;
+        outline: none;
+      }
+      textarea:focus {
+        border-color: #18a0fb;
+      }
+      .hint {
+        font-size: 11px;
+        color: #aaa;
+        margin-top: 6px;
+      }
+      .buttons {
+        display: flex;
+        gap: 8px;
+        margin-top: 12px;
+      }
+      button {
+        flex: 1;
+        padding: 8px 0;
+        border-radius: 6px;
+        border: none;
+        cursor: pointer;
+        font-size: 13px;
+        font-weight: 500;
+      }
+      .primary {
+        background: #18a0fb;
+        color: white;
+      }
+      .primary:hover {
+        background: #0d8de3;
+      }
+      .secondary {
+        background: #f0f0f0;
+        color: #333;
+      }
+      .secondary:hover {
+        background: #e0e0e0;
+      }
+      .error {
+        font-size: 11px;
+        color: #f24822;
+        margin-top: 6px;
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>Design Automation Importer</h3>
+    <p class="subtitle">figma-output.json을 붙여넣어 레이아웃을 생성합니다</p>
+    <textarea id="json-input" placeholder='{"type": "PAGE", "frames": [...]}'></textarea>
+    <p class="hint">output/figma-output.json 파일 내용을 위에 붙여넣으세요.</p>
+    <p class="error" id="error-msg"></p>
+    <div class="buttons">
+      <button class="secondary" id="cancel">취소</button>
+      <button class="primary" id="import">레이아웃 생성</button>
+    </div>
+
+    <script>
+      const errorMsg = document.getElementById("error-msg");
+
+      document.getElementById("import").onclick = () => {
+        const json = document.getElementById("json-input").value.trim();
+        errorMsg.style.display = "none";
+
+        if (!json) {
+          errorMsg.textContent = "JSON을 입력해주세요.";
+          errorMsg.style.display = "block";
+          return;
+        }
+
+        try {
+          JSON.parse(json);
+        } catch (e) {
+          errorMsg.textContent = "유효하지 않은 JSON입니다.";
+          errorMsg.style.display = "block";
+          return;
+        }
+
+        parent.postMessage({ pluginMessage: { type: "import", json } }, "*");
+      };
+
+      document.getElementById("cancel").onclick = () => {
+        parent.postMessage({ pluginMessage: { type: "cancel" } }, "*");
+      };
+    </script>
+  </body>
+</html>

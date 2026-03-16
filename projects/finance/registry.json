@@ -1,0 +1,243 @@
+{
+  "components": {
+    "header": {
+      "figmaComponentKey": "header_master",
+      "variants": ["default"],
+      "props": {
+        "title": { "type": "string", "required": true },
+        "subtitle": { "type": "string", "required": false },
+        "actions": { "type": "array", "required": false }
+      },
+      "size": { "minWidth": 12, "height": "auto" }
+    },
+    "navbar": {
+      "figmaComponentKey": "navbar",
+      "variants": ["default"],
+      "props": {
+        "logo": { "type": "string", "required": false },
+        "items": { "type": "array", "required": true },
+        "activeItem": { "type": "string", "required": false }
+      },
+      "size": { "minWidth": 12, "height": "auto" }
+    },
+    "sidebar": {
+      "figmaComponentKey": "sidebar",
+      "variants": ["default", "collapsed"],
+      "props": {
+        "items": { "type": "array", "required": true },
+        "activeItem": { "type": "string", "required": false }
+      },
+      "size": { "minWidth": 2, "height": "auto" }
+    },
+    "breadcrumb": {
+      "figmaComponentKey": "breadcrumb",
+      "variants": ["default"],
+      "props": {
+        "items": { "type": "array", "required": true }
+      },
+      "size": { "minWidth": 4, "height": "auto" }
+    },
+    "tabs": {
+      "figmaComponentKey": "tabs",
+      "variants": ["default", "pill"],
+      "props": {
+        "items": { "type": "array", "required": true },
+        "activeItem": { "type": "string", "required": false }
+      },
+      "size": { "minWidth": 6, "height": "auto" }
+    },
+    "button": {
+      "figmaComponentKey": "button",
+      "variants": ["primary", "secondary", "ghost", "danger"],
+      "props": {
+        "label": { "type": "string", "required": true },
+        "icon": { "type": "string", "required": false },
+        "disabled": { "type": "boolean", "required": false }
+      },
+      "size": { "minWidth": 1, "height": "auto" }
+    },
+    "input": {
+      "figmaComponentKey": "input",
+      "variants": ["default", "error", "disabled"],
+      "props": {
+        "label": { "type": "string", "required": false },
+        "placeholder": { "type": "string", "required": false },
+        "value": { "type": "string", "required": false }
+      },
+      "size": { "minWidth": 3, "height": "auto" }
+    },
+    "select": {
+      "figmaComponentKey": "select",
+      "variants": ["default", "error"],
+      "props": {
+        "label": { "type": "string", "required": false },
+        "placeholder": { "type": "string", "required": false },
+        "options": { "type": "array", "required": false }
+      },
+      "size": { "minWidth": 3, "height": "auto" }
+    },
+    "textarea": {
+      "figmaComponentKey": "textarea",
+      "variants": ["default", "error"],
+      "props": {
+        "label": { "type": "string", "required": false },
+        "placeholder": { "type": "string", "required": false },
+        "rows": { "type": "number", "required": false }
+      },
+      "size": { "minWidth": 4, "height": "auto" }
+    },
+    "checkbox": {
+      "figmaComponentKey": "checkbox",
+      "variants": ["default", "checked", "indeterminate"],
+      "props": {
+        "label": { "type": "string", "required": true },
+        "checked": { "type": "boolean", "required": false }
+      },
+      "size": { "minWidth": 2, "height": "auto" }
+    },
+    "toggle": {
+      "figmaComponentKey": "toggle",
+      "variants": ["on", "off"],
+      "props": {
+        "label": { "type": "string", "required": false },
+        "enabled": { "type": "boolean", "required": false }
+      },
+      "size": { "minWidth": 2, "height": "auto" }
+    },
+    "badge": {
+      "figmaComponentKey": "badge",
+      "variants": ["default", "success", "warning", "error", "info"],
+      "props": {
+        "label": { "type": "string", "required": true }
+      },
+      "size": { "minWidth": 1, "height": "auto" }
+    },
+    "avatar": {
+      "figmaComponentKey": "avatar",
+      "variants": ["sm", "md", "lg"],
+      "props": {
+        "name": { "type": "string", "required": true },
+        "image": { "type": "string", "required": false }
+      },
+      "size": { "minWidth": 1, "height": "auto" }
+    },
+    "alert": {
+      "figmaComponentKey": "alert",
+      "variants": ["info", "success", "warning", "error"],
+      "props": {
+        "title": { "type": "string", "required": true },
+        "message": { "type": "string", "required": false }
+      },
+      "size": { "minWidth": 6, "height": "auto" }
+    },
+    "toast": {
+      "figmaComponentKey": "toast",
+      "variants": ["info", "success", "warning", "error"],
+      "props": {
+        "message": { "type": "string", "required": true }
+      },
+      "size": { "minWidth": 4, "height": "auto" }
+    },
+    "skeleton": {
+      "figmaComponentKey": "skeleton",
+      "variants": ["text", "card", "avatar"],
+      "props": {
+        "lines": { "type": "number", "required": false }
+      },
+      "size": { "minWidth": 3, "height": "auto" }
+    },
+    "card": {
+      "figmaComponentKey": "card",
+      "variants": ["default", "bordered"],
+      "props": {
+        "title": { "type": "string", "required": false },
+        "description": { "type": "string", "required": false }
+      },
+      "size": { "minWidth": 3, "height": "auto" }
+    },
+    "modal": {
+      "figmaComponentKey": "modal",
+      "variants": ["default", "confirm"],
+      "props": {
+        "title": { "type": "string", "required": true },
+        "description": { "type": "string", "required": false },
+        "confirmLabel": { "type": "string", "required": false },
+        "cancelLabel": { "type": "string", "required": false }
+      },
+      "size": { "minWidth": 4, "height": "auto" }
+    },
+    "divider": {
+      "figmaComponentKey": "divider",
+      "variants": ["horizontal", "vertical"],
+      "props": {
+        "label": { "type": "string", "required": false }
+      },
+      "size": { "minWidth": 1, "height": "auto" }
+    },
+    "statCard": {
+      "figmaComponentKey": "stat_card",
+      "variants": ["default", "positive", "negative"],
+      "props": {
+        "label": { "type": "string", "required": true },
+        "value": { "type": "string", "required": true },
+        "change": { "type": "string", "required": false }
+      },
+      "size": { "minWidth": 3, "height": "auto" }
+    },
+    "chartCard": {
+      "figmaComponentKey": "chart_card",
+      "variants": ["line", "bar"],
+      "props": {
+        "title": { "type": "string", "required": true },
+        "chartType": { "type": "string", "required": true },
+        "dataSource": { "type": "string", "required": false }
+      },
+      "size": { "minWidth": 4, "height": "auto" }
+    },
+    "dataTable": {
+      "figmaComponentKey": "table_master",
+      "variants": ["default"],
+      "props": {
+        "title": { "type": "string", "required": true },
+        "columns": { "type": "array", "required": true },
+        "rowCount": { "type": "number", "required": false }
+      },
+      "size": { "minWidth": 4, "height": "auto" }
+    },
+    "filterBar": {
+      "figmaComponentKey": "filter_bar",
+      "variants": ["default"],
+      "props": {
+        "filters": { "type": "array", "required": true }
+      },
+      "size": { "minWidth": 12, "height": "auto" }
+    },
+    "detailCard": {
+      "figmaComponentKey": "detail_card",
+      "variants": ["default", "compact"],
+      "props": {
+        "title": { "type": "string", "required": true },
+        "fields": { "type": "array", "required": true }
+      },
+      "size": { "minWidth": 4, "height": "auto" }
+    },
+    "listItem": {
+      "figmaComponentKey": "list_item",
+      "variants": ["default", "compact"],
+      "props": {
+        "title": { "type": "string", "required": true },
+        "description": { "type": "string", "required": false },
+        "meta": { "type": "string", "required": false }
+      },
+      "size": { "minWidth": 12, "height": "auto" }
+    },
+    "pagination": {
+      "figmaComponentKey": "pagination",
+      "variants": ["default"],
+      "props": {
+        "totalPages": { "type": "number", "required": false }
+      },
+      "size": { "minWidth": 12, "height": "auto" }
+    }
+  }
+}

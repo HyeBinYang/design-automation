@@ -1,0 +1,18 @@
+{
+  "name": "design-automation",
+  "version": "1.0.0",
+  "description": "AI-powered design automation system - generates Figma-ready page specs without a designer",
+  "main": "generate-page.js",
+  "type": "module",
+  "scripts": {
+    "generate": "node generate-page.js",
+    "generate:dashboard": "node generate-page.js requests/dashboard.json",
+    "generate:list": "node generate-page.js requests/list.json",
+    "generate:detail": "node generate-page.js requests/detail.json"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^17.3.1",
+    "js-yaml": "^4.1.0"
+  }
+}
